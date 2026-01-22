@@ -1,0 +1,8 @@
+## Interface: 0
+## Title: Questie Overrides
+## Notes: Overrides for Questie
+## Author: You
+## Version: 1.0
+## Dependencies: Questie
+
+tracker.lua
